@@ -7,7 +7,9 @@
 Entry for the make.fun bounty
 [Fastest Top-10 Word Frequency Sprint in Node](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636).
 
-`main.ts` (run by Node.js 22 as `node main.ts`) reads the single test file
+`main.mjs` is the brief-facing entrypoint and `main.ts` (run by Node.js 22
+as `node main.ts`, the file make.fun's runtime executes) holds the program;
+`node main.mjs` runs exactly the same code. It reads the single test file
 in `/input` and writes the ten most frequent lowercase words to the
 matching file in `/output`, one `word count` per line: highest count
 first, ties in ascending lexicographic order, fewer than ten lines when
